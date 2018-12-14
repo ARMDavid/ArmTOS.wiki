@@ -5,9 +5,16 @@ ARM is a re-implementation of an Atari TOS like OS on ARM based systems.  At fir
 
 Over time more and more of the OS will be either re-implemented or ported to run native on the ARM.  This will provide performance improvements to the system as it is done.  This will take some time, and be a slow process.  Though I have finally gotten myself to the point of spending enough time in Linux on the RPi to get some work towards this goal done.
 
+***
+
 ## RoadMap, For now, up to v00.01:
+
 It is likely to be months before v00.01 is reached.
+
 PreAlpha0 : Get basic support for USB Keyboard/Mouse, SD-Card and framebuffer video working to usable.
+
 PreAlpha1 : Get the 68020 emulation working.
+
 PreAlpha2 : Get EmuTOS to boot, with FAT32 SD card support.
+
 v00.01-Alpha : Once EmuTOS is able to run a few GEM based programs we are here.
