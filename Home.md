@@ -2,8 +2,41 @@ Welcome to the ArmTOS wiki!
 
 ## What is ArmTOS?
 
-I need to completely rewrite this section.
+ARMTOS is pretty much exactly what its name implies, an ARM based Operating System that is API compatible with Atari TOS, and shares many similarities with Atari TOS.
 
+As for the structure of the system, it is largely based on the structure of TOS, with a bit more modularity in mind.   With traditional Atari TOS we have:
+
+*BIOS
+* XBIOS
+* GEMDOS/MiNT
+* VDI
+* VDI Drivers
+* AES
+* DeskTop
+* Desk Accessories
+
+With ARMTOS the structure is (incomplete section):
+
+* Core, Provides the core memory management and task switching functions, used by everything else, and manages drivers.
+* DISKBIOS, Takes care of low level (BIOS/XBIOS) block mass storage operations.
+* CONBIOS, Takes care of BIOS/XBIOS level Console Input/OUTPUT.
+* TIMEBIOS, BIOS Level time keeping.
+* SCREENBIOS, XBIOS level screen operations.
+* MOUSEBIOS, XBIOS level mouse functions.
+* SOUNDBIOS, XBIOS level sound functions.
+* DMABIOS, XBIOS DMA functions.
+* BIOSUTIL, BIOS/XBIOS Utility functions.
+* DOSFILE, File and directory related functions of GEMDOS.
+* DOSCON, Console related functions of GEMDOS.
+* DOSTIME, Date/Time related functions of GEMDOS.
+* DOSMEM, GEMDOS memory management functions.
+* DOSPROC, Process management functions.
+* DOSUTIL, Various support functionality of GEMDOS.
+* VDISCREEN, VDI Screen management functions.
+* VDIVECT, VDI vector functions.
+* VDIRAST, VDI Raster based functions.
+
+The above list is far from complete, it is just a quick overview, and a work in progress.
 
 ***
 
